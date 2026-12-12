@@ -14,10 +14,10 @@
 
 Me encanta la creatividad y desarrollar soluciones que hagan más fácil la vida de las personas.
 
-- 🤖 Me interesa el área de **inteligencia artificial**
-- 🧠 Tengo experiencia previa desarrollando **proyectos con agentes**
-- 🐍 Trabajo principalmente con **Python**, y también con **JavaScript**
-- 🎓 Actualmente estudio en el **Tecnológico de Veracruz**
+- Me interesa el área de **inteligencia artificial**
+- Tengo experiencia previa desarrollando **proyectos con agentes**
+- Trabajo principalmente con **Python**, y también con **JavaScript**
+- Actualmente estudio en el **Tecnológico de Veracruz**
 
 ---
 
