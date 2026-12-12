@@ -1,16 +1,58 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Jessica-Reyes06/Jessica-Reyes06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ¡Hola! Soy Jessica Reyes Muro 👋
 
-Here are some ideas to get you started:
+### Estudiante de Ingeniería en Sistemas Computacionales · Tecnológico de Veracruz
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Creatividad + código para desarrollar cosas que ayuden a los demás*
+
+</div>
+
+---
+
+## ✨ Sobre mí
+
+Me encanta la creatividad y desarrollar soluciones que hagan más fácil la vida de las personas.
+
+- 🤖 Me interesa el área de **inteligencia artificial**
+- 🧠 Tengo experiencia previa desarrollando **proyectos con agentes**
+- 🐍 Trabajo principalmente con **Python**, y también con **JavaScript**
+- 🎓 Actualmente estudio en el **Tecnológico de Veracruz**
+
+---
+
+## 🛠️ Habilidades
+
+**Lenguajes**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frameworks y bases de datos**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Herramientas**
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+---
+
+## 📫 Contacto
+
+[![Gmail](https://img.shields.io/badge/jessicareyesmuro@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jessicareyesmuro@gmail.com)
+
+<!-- Sitio web: agrégalo aquí cuando lo tengas listo -->
+
+---
+
+<div align="center">
+
+💡 *Siempre aprendiendo, creando y buscando cómo ayudar.*
+
+</div>
